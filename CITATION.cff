@@ -18,7 +18,7 @@ authors:
 version: 0.1.2
 date-released: 2026-11-06
 repository-code: "https://github.com/PKU-OV3-LAB/3R-Adapter"
-url: "https://pku-ov3-lab.github.io/3R-Adapter/"
+url: "https://azx030512.github.io/papers/3r-adapter/"
 preferred-citation:
   type: article
   title: "3R-Adapter: Retrieval, Rewiring, and Refinement for Efficient Adaptation of 3D Reconstruction Model"

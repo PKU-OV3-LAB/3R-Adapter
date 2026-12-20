@@ -14,7 +14,7 @@ library_name: pytorch
 
 When appearance changes across views, a frozen reconstruction model can lose correspondences needed for reliable geometry. Deformable Retrieval finds candidate cross-view evidence, Relational Rewiring adjusts feature interactions, and Consistency Refinement consolidates the updated correspondences.
 
-[NeurIPS 2026 Spotlight paper](https://arxiv.org/abs/2611.11964) · [arXiv](https://arxiv.org/abs/2611.11964) · [Project](https://pku-ov3-lab.github.io/3R-Adapter/) · [Code](https://github.com/PKU-OV3-LAB/3R-Adapter)
+[NeurIPS 2026 Spotlight paper](https://arxiv.org/abs/2611.11964) · [arXiv](https://arxiv.org/abs/2611.11964) · [Project](https://azx030512.github.io/papers/3r-adapter/) · [Code](https://github.com/PKU-OV3-LAB/3R-Adapter)
 
 ## Model and weight availability
 
