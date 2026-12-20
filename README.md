@@ -24,6 +24,38 @@
   The paper has been accepted as <b>NeurIPS 2026 Spotlight</b>.
 </div>
 
+## Research overview
+
+When appearance changes across views, a frozen reconstruction model can lose correspondences needed for reliable geometry. Deformable Retrieval finds candidate cross-view evidence, Relational Rewiring adjusts feature interactions, and Consistency Refinement consolidates the updated correspondences.
+
+## Quick start
+
+For the Pi3 low-light experiment, first complete [installation](#installation), obtain the [Pi3 base weights](#pretrained-weights), and set `OXFORD_DATA` to the processed Oxford Day&Night root. From the repository root:
+
+```bash
+python -m adapter3r train --backbone pi3 --pretrained checkpoints/Pi3/model.safetensors --data-root "$OXFORD_DATA" --seed 1111 --gpu 0 --output-dir outputs/pi3
+python -m adapter3r evaluate --backbone pi3 --checkpoint outputs/pi3/ckpts/best_model/pytorch_model.bin --pretrained checkpoints/Pi3 --data-root "$OXFORD_DATA" --gpu 0 --output-dir outputs/pi3_eval
+```
+This evaluates the trained reconstruction model. The layer-wise correspondence analysis below is a different experiment.
+
+## Selected results
+
+Table 4(c) · Night cross-view Match@1 (%) with a fixed 3×3 spatial tolerance. These scores measure correspondence recovery, not camera pose accuracy or Chamfer distance.
+
+| Decoder block | Frozen | Adapted |
+| --- | --- | --- |
+| 19 | 2.86 | 3.85 |
+| 21 | 14.38 | 19.21 |
+| 23 | 26.47 | 33.19 |
+| 25 | 36.02 | 44.41 |
+
+[Experimental data](results/public_results.json) · [Paper metadata](research.json) · [Model card](https://huggingface.co/zxAi/3R-Adapter) · [Publication](https://arxiv.org/abs/2611.11964).
+
+Model variant, initialization, decoder blocks and data regime matter. Do not apply the parameter count or low-light improvement of one configuration to all backbones. Distances in the joint human–scene evaluation are normalized.
+
+**Related papers.** [VGP](https://github.com/PKU-OV3-LAB/ICML2025-VGP) · [GAPrompt](https://github.com/PKU-OV3-LAB/ICML2025-GAPrompt) · [GAPrompt++](https://github.com/PKU-OV3-LAB/GAPromptPlus).
+
+
 ## Overview
 
 **3R-Adapter** is a relation-centric framework for

@@ -1,0 +1,62 @@
+{
+  "title": "3R-Adapter: Retrieval, Rewiring, and Refinement for Efficient Adaptation of 3D Reconstruction Model",
+  "authors": [
+    "Zixiang Ai",
+    "Zhenyu Cui",
+    "Xu Zou",
+    "Jiahuan Zhou"
+  ],
+  "venue": "NeurIPS 2026 Spotlight",
+  "arxiv": "2611.11964",
+  "publication": "https://arxiv.org/abs/2611.11964",
+  "project": "https://pku-ov3-lab.github.io/3R-Adapter/",
+  "code": "https://github.com/PKU-OV3-LAB/3R-Adapter",
+  "topic_keywords": [
+    "3d-reconstruction",
+    "multi-view-geometry",
+    "low-light",
+    "parameter-efficient-fine-tuning",
+    "camera-pose-estimation",
+    "neurips-2026"
+  ],
+  "model_card": "MODEL_CARD.md",
+  "datasets": [],
+  "related_work": [
+    "https://github.com/PKU-OV3-LAB/ICML2025-VGP",
+    "https://github.com/PKU-OV3-LAB/ICML2025-GAPrompt",
+    "https://github.com/PKU-OV3-LAB/GAPromptPlus"
+  ],
+  "selected_results": {
+    "protocol": "Table 4(c) · Night cross-view Match@1 (%) with a fixed 3×3 spatial tolerance. These scores measure correspondence recovery, not camera pose accuracy or Chamfer distance.",
+    "columns": [
+      "Decoder block",
+      "Frozen",
+      "Adapted"
+    ],
+    "rows": [
+      [
+        19,
+        2.86,
+        3.85
+      ],
+      [
+        21,
+        14.38,
+        19.21
+      ],
+      [
+        23,
+        26.47,
+        33.19
+      ],
+      [
+        25,
+        36.02,
+        44.41
+      ]
+    ],
+    "full_results": "results/public_results.json"
+  },
+  "weight_availability": "The [weight manifest](https://github.com/PKU-OV3-LAB/3R-Adapter/blob/main/results/release_weights.json) lists validation-selected files and hashes. It is not a download endpoint. The GitHub release assets are presentation/site material, not downstream weight files. [Base weights and training instructions](https://github.com/PKU-OV3-LAB/3R-Adapter#pretrained-weights) are available.",
+  "hugging_face_model_card": "https://huggingface.co/zxAi/3R-Adapter"
+}
